@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Planificador de Ruta</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Repartidores De Elaborados CG</h1>
+  </header>
+
+  <section id="map"></section>
+
+  <!-- Panel inferior -->
+  <section class="panel">
+    
+    <div class="form-box">
+      <h2>Registrar Cliente</h2>
+
+      <input id="nombre" type="text" placeholder="Nombre del cliente">
+      <input id="municipio" type="text" placeholder="Municipio (Ej. Cadereyta)">
+      <input id="lat" type="number" step="any" placeholder="Latitud">
+      <input id="lng" type="number" step="any" placeholder="Longitud">
+      
+      <div class="btn-group">
+        <button id="btnAgregar">Registrar</button>
+      </div>
+    </div>
+
+    <div class="clientes-box">
+      <h3>Clientes Registrados</h3>
+      <ul id="lista"></ul>
+    </div>
+
+    <div class="ruta-box">
+      <h3>Mi ruta </h3>
+      <ol id="ordenRuta"></ol>
+      <p><b>Distancia Total:</b> <span id="distancia">0.00</span> km</p>
+      <button id="btnLimpiarRuta" class="danger">Reiniciar Ruta</button>
+    </div>
+
+  </section>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
